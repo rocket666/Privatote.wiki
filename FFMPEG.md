@@ -18,6 +18,7 @@ ffmpeg -i test.mp4 -c copy -start_number 0 -hls_time 10 -hls_list_size 0 -hls_se
 index.m3u8，表示索引文件名称。
 
 文件格式规范，[RFC8216](https://tools.ietf.org/html/draft-pantos-hls-rfc8216bis-04#section-4) 草案
+
 #EXTM3U
 #EXT-X-VERSION:3 // 版本信息
 
