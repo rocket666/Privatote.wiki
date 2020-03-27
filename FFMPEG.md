@@ -16,3 +16,20 @@ ffmpeg -i test.mp4 -c copy -start_number 0 -hls_time 10 -hls_list_size 0 -hls_se
 -hls_segment_filename，表示指定 TS 文件的名称。
 
 index.m3u8，表示索引文件名称。
+
+文件格式规范，[RFC8216](https://tools.ietf.org/html/draft-pantos-hls-rfc8216bis-04#section-4) 草案
+#EXTM3U
+#EXT-X-VERSION:3 // 版本信息
+
+#EXT-X-TARGETDURATION:11 // 每个分片的目标时长
+
+#EXT-X-MEDIA-SEQUENCE:0 // 分片起始编号
+
+#EXTINF:10.922578, // 分片实际时长
+
+test000.ts // 分片文件
+
+#EXTINF:9.929578, // 第二个分片实际时长
+
+test001.ts // 第二个分片文件
+...
