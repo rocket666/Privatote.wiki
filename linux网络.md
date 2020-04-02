@@ -10,4 +10,9 @@ grub2-mkconfig -o /boot/grub2/grub.cfg
 组合1      1            0          em1  
 组合2      0            0          eth0  
 
+查看网关  
+route -n  
+使用-n参数不解析主机名  
+
+ 
  
